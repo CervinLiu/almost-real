@@ -8,7 +8,7 @@ export default function AboutPage() {
       </p>
       <p className="muted">Almost：极尽真实。Real：几乎，不是。名字本身就是提醒。</p>
       <p className="muted small">
-        核心 AGPL-3.0，适配器 SDK 与示例 MIT。无遥测、无外部上报。数据在你自己服务器上。
+        代码 MIT，依赖各自保留原许可证。无遥测、无外部上报。数据在你自己服务器上。
       </p>
       <p>
         <a href="/">← 返回</a>

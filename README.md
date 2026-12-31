@@ -7,9 +7,9 @@
 名字有两层意思：**极尽真实**，以及提醒你**几乎，不是**。
 
 <p>
-  <a href="LICENSE"><img alt="License: AGPL-3.0" src="https://img.shields.io/badge/license-AGPL--3.0-blue"></a>
+  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-green"></a>
   <img alt="Node" src="https://img.shields.io/badge/node-%3E%3D20-brightgreen">
-  <img alt="Status" src="https://img.shields.io/badge/status-v5.1.1-orange">
+  <img alt="Status" src="https://img.shields.io/badge/status-v5.1.2-orange">
 </p>
 
 _A self-hosted AI companion with her own WeChat account, persona, life and memory. She does not reply instantly, does not always agree, and will not tell you she is an AI. Almost real — not real._
@@ -178,7 +178,11 @@ docs/            部署、适配器、控制台、人格、已知限制
 
 ## License
 
-[AGPL-3.0](LICENSE)。你可以自托管、修改、二次开发；如果改成网络服务对外提供，需要开源你的修改。
+[MIT](LICENSE)，版权人 Cervin Liu。
+
+你可以自托管、修改、闭源分发、商用，只要保留版权声明和许可证文本。MIT 不含明示专利许可，也不授予“Almost Real”名称与标识的商标权。第三方依赖各自保留原许可证（主要是 MIT / ISC / BSD / Apache-2.0，`lightningcss` 为 MPL-2.0）。
+
+> v5.1.1 及更早的 release 以 AGPL-3.0 发布；从 v5.1.2 起改为 MIT。已经取得旧版本的人，对旧版本仍享有 AGPL 的权利。
 
 ---
 

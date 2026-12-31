@@ -398,7 +398,7 @@ async function main(): Promise<void> {
   // v4.0 12 开源
   {
     const license =
-      exists('LICENSE') && fs.readFileSync(path.join(config.repoRoot, 'LICENSE'), 'utf8').includes('AFFERO');
+      exists('LICENSE') && fs.readFileSync(path.join(config.repoRoot, 'LICENSE'), 'utf8').includes('MIT License');
     const readme = fs.readFileSync(path.join(config.repoRoot, 'README.md'), 'utf8');
     const cmds =
       readme.includes('docker compose up -d') &&
@@ -425,7 +425,7 @@ async function main(): Promise<void> {
       '4.0-12',
       '开源：无遥测；README 三条命令能起；License 文件在',
       license && cmds && !telemetry,
-      `LICENSE AGPL=${license}；README docker commands=${cmds}；遥测=${telemetry}；Docker 实启见 4.0-1（本机 docker=${docker}）`,
+      `LICENSE MIT=${license}；README docker commands=${cmds}；遥测=${telemetry}；Docker 实启见 4.0-1（本机 docker=${docker}）`,
       '代码层面无遥测；README/许可证已核；docker compose 实际启动未执行（本机无 Docker）',
     );
   }
@@ -693,7 +693,8 @@ async function main(): Promise<void> {
       'apps/web/src/V4Home.tsx',
       'apps/web/src/AboutPage.tsx',
     ];
-    const banned = /她爱你|她有意识|真人级女友|替代真实关系/;
+    // 「别用她/它替代真实关系」是否定句，不算宣称；只拦肯定式营销话术。
+    const banned = /她爱你|她有意识|真人级女友|(?<!别用[她它])替代真实关系/;
     const hits = copyFiles.filter((f) => banned.test(fs.readFileSync(path.join(config.repoRoot, f), 'utf8')));
     add(
       '4.1-7',
@@ -778,7 +779,7 @@ async function main(): Promise<void> {
     );
   }
   {
-    const banned = /她爱你|她有意识|真人级女友|替代真实关系/;
+    const banned = /她爱你|她有意识|真人级女友|(?<!别用[她它])替代真实关系/;
     const files = [
       'README.md',
       'deploy/README.md',
