@@ -1,0 +1,46 @@
+{
+  "name": "almost-real",
+  "version": "5.1.1",
+  "private": true,
+  "type": "module",
+  "description": "Almost Real · v5.1",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "pnpm --parallel --filter @almost-real/server --filter @almost-real/web dev",
+    "dev:server": "pnpm --filter @almost-real/server dev",
+    "dev:web": "pnpm --filter @almost-real/web dev",
+    "build": "pnpm --filter @almost-real/shared build && pnpm --filter @almost-real/server build && pnpm --filter @almost-real/web build",
+    "start": "pnpm --filter @almost-real/server start",
+    "test": "vitest run",
+    "test:cov": "vitest run --coverage",
+    "typecheck": "pnpm -r typecheck",
+    "lint": "eslint .",
+    "format": "prettier --check .",
+    "seed": "pnpm --filter @almost-real/server seed",
+    "distill": "pnpm --filter @almost-real/server distill --",
+    "acceptance": "pnpm --filter @almost-real/server acceptance",
+    "blind:score": "pnpm --filter @almost-real/server blind:score --",
+    "acceptance:v35": "pnpm --filter @almost-real/server acceptance:v35",
+    "acceptance:v4": "pnpm --filter @almost-real/server acceptance:v4",
+    "acceptance:real": "pnpm --filter @almost-real/server acceptance:real",
+    "load:20gb": "pnpm --filter @almost-real/server load:20gb",
+    "almost-real-import": "pnpm --filter @almost-real/server import:wechat --",
+    "import:wechat": "pnpm --filter @almost-real/server import:wechat --",
+    "acceptance:v5": "pnpm --filter @almost-real/server acceptance:v5",
+    "backup": "pnpm --filter @almost-real/server backup",
+    "restore": "pnpm --filter @almost-real/server backup -- --restore"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^26.6.12",
+    "@vitest/coverage-v8": "^5.1.2",
+    "eslint": "^10.17.0",
+    "prettier": "^3.10.3",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.77.0",
+    "vitest": "^5.1.2"
+  }
+}

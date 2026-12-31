@@ -1,0 +1,21 @@
+services:
+  almost-real:
+    build: .
+    image: almostreal/almost-real:4.2.0
+    container_name: almost-real
+    restart: unless-stopped
+    ports:
+      - '8787:8787'
+    env_file:
+      - .env
+    environment:
+      HOST: 0.0.0.0
+      PORT: 8787
+      DATABASE_PATH: /data/almost-real.sqlite
+      AUTH_REQUIRED: '1'
+    volumes:
+      - almost-real-data:/data
+      - almost-real-assets:/app/data/assets
+volumes:
+  almost-real-data:
+  almost-real-assets:

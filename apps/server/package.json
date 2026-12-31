@@ -1,0 +1,39 @@
+{
+  "name": "@almost-real/server",
+  "version": "5.1.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "tsx src/index.ts",
+    "build": "tsc --noEmit -p tsconfig.json",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "seed": "tsx src/cli/seed.ts",
+    "distill": "tsx src/cli/distill.ts",
+    "acceptance": "tsx src/cli/acceptance.ts",
+    "simulate": "tsx src/cli/simulate.ts",
+    "blind:score": "tsx src/cli/blindScore.ts",
+    "acceptance:v35": "tsx src/cli/acceptanceV35.ts",
+    "acceptance:v4": "tsx src/cli/acceptanceV4.ts",
+    "acceptance:real": "tsx src/cli/acceptanceReal.ts",
+    "load:20gb": "tsx src/cli/load20gb.ts",
+    "import:wechat": "tsx src/cli/importWechat.ts",
+    "acceptance:v5": "tsx src/cli/acceptanceV5.ts",
+    "backup": "tsx src/cli/backup.ts"
+  },
+  "dependencies": {
+    "@almost-real/shared": "workspace:*",
+    "@fastify/static": "^11.0.0",
+    "adm-zip": "^0.6.1",
+    "better-sqlite3": "^13.2.0",
+    "dotenv": "^18.0.10",
+    "drizzle-orm": "^0.45.4",
+    "fastify": "^5.12.10",
+    "yaml": "^2.9.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/adm-zip": "^0.6.0",
+    "@types/better-sqlite3": "^9.6.0"
+  }
+}
