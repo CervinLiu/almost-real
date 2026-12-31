@@ -11,6 +11,16 @@ export default function AboutPage() {
         代码 MIT，依赖各自保留原许可证。无遥测、无外部上报。数据在你自己服务器上。
       </p>
       <p>
+        <img src="/fromalpha-logo.png" alt="FromAlpha" style={{ width: 200, height: 'auto' }} />
+      </p>
+      <p className="muted small">
+        Copyright © 2026–2027 FromAlpha. All Rights Reserved.
+      </p>
+      <p className="muted small">
+        开发者 Cervin Liu · 部分代码使用 DSH Go 2.3.3（DeepSeek Harness 0.3.0-rc.2）with DeepSeek
+        V4.1 flash 1217 编写 · 由 ButterflyEffect Manus 2.0 v26.21.1 审阅
+      </p>
+      <p>
         <a href="/">← 返回</a>
       </p>
     </div>

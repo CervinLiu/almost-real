@@ -1,10 +1,11 @@
 {
   "name": "almost-real",
-  "version": "5.1.2",
+  "version": "5.1.3",
   "license": "MIT",
   "private": true,
   "type": "module",
   "description": "Almost Real · v5.1",
+  "author": "Cervin Liu / FromAlpha",
   "engines": {
     "node": ">=20"
   },
