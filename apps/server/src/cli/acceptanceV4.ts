@@ -395,10 +395,10 @@ async function main(): Promise<void> {
     '与 v3.0 第 20 项同一类人类主观验收，未执行',
   );
 
-  // v4.0 12 开源
+  // v4.0 12 公开源代码
   {
     const license =
-      exists('LICENSE') && fs.readFileSync(path.join(config.repoRoot, 'LICENSE'), 'utf8').includes('MIT License');
+      exists('LICENSE') && fs.readFileSync(path.join(config.repoRoot, 'LICENSE'), 'utf8').includes('MITNC-1.0');
     const readme = fs.readFileSync(path.join(config.repoRoot, 'README.md'), 'utf8');
     const cmds =
       readme.includes('docker compose up -d') &&
@@ -423,9 +423,9 @@ async function main(): Promise<void> {
     });
     add(
       '4.0-12',
-      '开源：无遥测；README 三条命令能起；License 文件在',
+      '公开源代码：无遥测；README 三条命令能起；License 文件在',
       license && cmds && !telemetry,
-      `LICENSE MIT=${license}；README docker commands=${cmds}；遥测=${telemetry}；Docker 实启见 4.0-1（本机 docker=${docker}）`,
+      `LICENSE MITNC=${license}；README docker commands=${cmds}；遥测=${telemetry}；Docker 实启见 4.0-1（本机 docker=${docker}）`,
       '代码层面无遥测；README/许可证已核；docker compose 实际启动未执行（本机无 Docker）',
     );
   }

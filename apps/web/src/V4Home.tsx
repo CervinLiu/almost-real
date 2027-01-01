@@ -349,7 +349,7 @@ export default function V4Home() {
         </div>
       )}
       <footer className="ar-footer">
-        Almost Real · 开源自托管 · 她不是人，别把她当成真实的人。 · <a href="/about">关于</a>
+        Almost Real · source-available · 她不是人，别把她当成真实的人。 · <a href="/about">关于</a>
       </footer>
     </div>
   );

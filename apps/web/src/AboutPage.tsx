@@ -8,7 +8,8 @@ export default function AboutPage() {
       </p>
       <p className="muted">Almost：极尽真实。Real：几乎，不是。名字本身就是提醒。</p>
       <p className="muted small">
-        代码 MIT，依赖各自保留原许可证。无遥测、无外部上报。数据在你自己服务器上。
+        代码 MITNC-1.0（MIT + No Claude，source-available）：禁止 Anthropic 及其关联方使用；其他人和
+        Claude 用户可以正常使用。依赖各自保留原许可证。无遥测、无外部上报。数据在你自己服务器上。
       </p>
       <p>
         <img src="/fromalpha-logo.png" alt="FromAlpha" style={{ width: 200, height: 'auto' }} />

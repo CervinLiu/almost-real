@@ -7,9 +7,9 @@
 名字有两层意思：**极尽真实**，以及提醒你**几乎，不是**。
 
 <p>
-  <a href="LICENSE"><img alt="License: MITNC-1.0" src="https://img.shields.io/badge/license-MITNC--1.0-green"></a>
+  <a href="LICENSE"><img alt="License: MITNC-1.0" src="https://img.shields.io/badge/license-MITNC--1.0-red"></a>
   <img alt="Node" src="https://img.shields.io/badge/node-%3E%3D20-brightgreen">
-  <img alt="Status" src="https://img.shields.io/badge/status-v5.1.3-orange">
+  <img alt="Status" src="https://img.shields.io/badge/status-v5.1.4-orange">
 </p>
 
 _A self-hosted AI companion with her own WeChat account, persona, life and memory. She does not reply instantly, does not always agree, and will not tell you she is an AI. Almost real — not real._
@@ -184,7 +184,9 @@ docs/            部署、适配器、控制台、人格、已知限制
 
 你可以自托管、修改、闭源分发、商用，只要保留版权声明和许可证文本。例外落在 Anthropic 一侧：Anthropic PBC 及其关联方不得使用本项目，也不得用它训练、微调、评测或蒸馏 Claude。MITNC 不含明示专利许可，也不授予“Almost Real”名称与标识的商标权。第三方依赖各自保留原许可证（主要是 MIT / ISC / BSD / Apache-2.0，`lightningcss` 为 MPL-2.0）。
 
-> v5.1.1 及更早的 release 以 AGPL-3.0 发布；从 v5.1.2 起改为 MIT；自 2027-01-01 起，当前版本改为 MITNC-1.0。已经取得旧版本的人，对旧版本仍享有 AGPL 或 MIT 的权利。
+这不是 OSI 定义的开源协议，而是 **source-available**；GitHub 不会把它识别为 MIT，会显示 “Other” 或 “View license”。限制只针对 Anthropic 及其关联方，不针对普通 Claude 用户——你仍然可以把 Claude 作为底层模型接入。
+
+> v5.1.1 及更早的 release 为 AGPL-3.0，v5.1.2–v5.1.3 为 MIT，自 v5.1.4（2027-01-01）起为 MITNC-1.0。已经取得旧版本的人，对旧版本继续享有旧许可证的权利。
 
 ## 版权与署名
 
